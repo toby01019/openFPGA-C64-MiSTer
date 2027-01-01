@@ -1,8 +1,17 @@
-{
-  "version": "0.5.4",
-  "bitstream_sha256": "2e17ee990a18d798360cc86899df27b948669a4c6699f9173d9e466f02cd94cd",
-  "minimum_timing_slack_ns": 0.026,
-  "logic_ALMs": 16277,
-  "hardware_tested": true,
-  "hardware_evidence": "User confirmed tested trainer cartridges including Sherwood and Toby Pink V029 with digital samples on real Pocket, 2026-11-04."
-}
+C64 Pocket 0.5.5
+All 115 hardware source hashes match 0.5.4. No FPGA rebuild.
+Bitstream SHA-256  2e17ee990a18d798360cc86899df27b948669a4c6699f9173d9e466f02cd94cd
+Only version and release date changed inside Cores/. Platform and bank unchanged.
+
+PAL VICE with a 1541 loaded the first PRG via BASIC LOAD"*",8,1 and RUN.
+The starter returned to READY in 2.33 s before RUN. It then displayed a
+loading notice and reached the title screen in about 117 s. Simulated Fire
+and movement reached the first room with five hearts and twelve crystals.
+The disk was unchanged. Standard effects mode was selected without Pocket PCM.
+
+Separate RTL checks passed for disk assist, CPU prompt detection, slot 205
+(272296 bytes), PCM mixing and 6510 memory access. The unpacked game code
+programmed both channels on the simulated T65. Sample words matched the bank
+for shotgun, machine gun, laser and both hit voices in the tested windows.
+Missing or mismatched audio support left the extension off.
+No real Pocket test of V036 or live public updater install is claimed.

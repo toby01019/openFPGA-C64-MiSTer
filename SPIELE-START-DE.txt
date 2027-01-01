@@ -1,36 +1,40 @@
-C64 Pocket 0.5.2-alpha - Autostart und Aktivitaetsanzeige
-Entwicklungs-/Testfassung. Diese Erweiterung ist noch nicht auf echter Hardware getestet.
+C64 für Analogue Pocket 0.5.5
+Toby Try to Save the Pink · V036
 
-Core Settings -> Disk assist:
-- Auto start + activity: beide Hilfen eingeschaltet (Vorgabe).
-- Activity only: nur die kleine Diskettenanzeige.
-- Auto start only: nur automatischer Start.
-- Off: beide Hilfen aus; Laden wie bisher mit LOAD* und RUN.
+Neu sind die Grafiken und Animationen von V036 sowie ein kurzer Starter
+mit Ladehinweis. Der FPGA-Core und seine Einstellungen entsprechen 0.5.4.
+Die neue Diskette wurde in VICE und mit Core-Simulationen geprüft.
+Der Test von V036 auf einem echten Pocket steht noch aus.
 
-Am leeren BASIC-READY-Prompt eine D64 oder G64 unter Disk 8 auswaehlen
-und das Pocket-Menue schliessen. Danach die Menue-Tasten loslassen. Der Core tippt LOAD"*",8,1 und startet
-nach erfolgreicher Rueckkehr zu BASIC mit RUN. Bei selbststartenden
-Programmen wird kein RUN nachgeschickt. Disk 9 startet niemals automatisch. Bei eingestecktem CRT-Modul bleibt
-der Disk-Autostart aus; manuelles Laden ist weiterhin moeglich.
-Diskettenwechsel im laufenden Spiel bleiben reine Diskettenwechsel.
+INSTALLATION
+Sichere deine microSD-Karte. Schalte den Pocket aus und entpacke
+die SD-ZIP direkt ins Hauptverzeichnis der Karte. Führe die Ordner
+zusammen. Eigene Spiele, ROMs und Spielstände behalten. Eine vorhandene
+V029 bleibt unter ihrem alten Namen auf der Karte.
+Ab 0.5.2 musst du nichts umbenennen. Bei 0.5.1 oder älter zuerst
+MIGRATION-DE.txt lesen. Der Core heißt toby01019.C64, die Plattform c64.
+Benötigt werden Firmware 2.3 oder neuer und deine eigenen ROMs unter
+Assets/c64/common/ (basic.bin und kernal.bin je 8 KiB, characters.bin
+4 KiB und für die Diskette 1541.bin mit 16 KiB).
 
-Eine manuelle Eingabe oder das Oeffnen der Bildschirmtastatur bricht den
-Autostart ab. Wird waehrend des Tippens das Pocket-Menue geoeffnet, wird
-abgebrochen, damit keine doppelten Zeichen entstehen. Eine bereits teilweise
-getippte Eingabe wird nicht automatisch geloescht. LOAD*/RUN bleiben nutzbar.
-Die automatische Erkennung richtet sich nach dem normalen C64 BASIC V2 /
-KERNAL. Bei abweichenden ROMs ggf. Activity only verwenden und manuell laden.
+SPIELSTART
+1. C64 starten. Für digitale Effekte vor Spielbeginn unter Core Settings
+   „REU memory“ auf „512 KiB“ und „Ultimate Audio (TobyPink)“ auf
+   „On (2 voices)“ stellen. „Joystick port“ auf „Port 2“ lassen.
+2. Bei leerem READY ohne Cartridge unter Disk 8 die Datei wählen.
+   Games > Disketten D64 > TobyPink-Pocket-V036.d64
+3. Menü schließen und Tasten loslassen. Mit „Disk assist“ auf
+   „Auto start + activity“ startet TOBY START automatisch. Nach dem
+   Ladehinweis dauert es etwa zwei Minuten bis zum Titelbild.
+   Bei manuellem Start LOAD"*",8,1 und Return drücken. Nach dem Laden
+   RUN und Return drücken. Die Diskette eingelegt lassen.
+4. Am Titelbild A drücken. Das Steuerkreuz bewegt Toby. Hoch springt
+   oder klettert, A schießt, R wechselt die Waffe. Unten und A startet
+   die Säge. Vor dem Eingang Hoch drücken.
 
-Das kleine Diskettensymbol oben rechts zeigt Datei-/Laufwerksaktivitaet
-und automatisches Tippen. Es ist keine Prozent- oder Restzeitanzeige und
-verschwindet nach der Aktivitaet. Bei angehaltenem C64 bleibt auch dessen
-Bild stehen. Ein Fehlerblinken des 1541-Laufwerks kann sichtbar bleiben.
-Die bisherige Bildaufloesung, Pixelphase und Audioausgabe bleiben erhalten.
+V027-AUDIO.REU bleibt unter Assets/c64/common/. Das ist auch für V036
+der richtige Dateiname. Der Core lädt die Bank selbst. Ohne die Bank
+oder bei ausgeschalteter Audioerweiterung bleiben die normalen Effekte.
+Falls der Updater V036 noch nicht anzeigt, verwende die SD-ZIP.
 
-Kurzer Hardwaretest:
-1. Ein bekanntes D64-Spiel am READY-Prompt auswaehlen: startet es ohne LOAD*?
-2. Ein G64 und ein Spiel mit Diskettenwechsel testen: Nachladen weiterhin okay?
-3. Disk assist -> Off: LOAD*, RUN und Tastaturen wie bisher bedienen.
-Bitte auf unveraendertes Bild und Ton achten. 0.5.1 als Rueckfall behalten.
-
-TobyPink: Vor dem Start REU 512 KiB und Ultimate Audio (2 voices) einschalten. TobyPink-Pocket-V029.d64 in Disk 8 auswaehlen. Erstes Programm: TOBY TITLE. V027-AUDIO.REU ist eine Samplebank, kein Startprogramm.
+Community-Port auf Basis von MiSTer C64 mit KI-Unterstützung.

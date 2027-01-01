@@ -1,11 +1,12 @@
 # Updates
 
-Core ID: `toby01019.C64`; platform: `c64`.
-Repository: `toby01019/openFPGA-C64-MiSTer`.
-Release asset filter: `^C64-Pocket-.*-Test-SD-EN\.zip$`.
+The core ID is `toby01019.C64` on platform `c64`.
+The GitHub repository is `toby01019/openFPGA-C64-MiSTer`.
+The registered filter is `^C64-Pocket-.*-Test-SD-EN\.zip$`.
 
-0.5.4 is now published on GitHub. Automatic availability in pupdate
-and Pocket Sync depends on the next openFPGA Library catalog refresh.
-No catalog availability or new updater installation test is claimed here.
-The SD ZIP can be installed manually immediately. Older releases remain archived.
-From 0.5.2 onwards no folder renaming is needed. Earlier: see MIGRATION-EN.txt.
+Both pupdate and Pocket Sync use the openFPGA Library inventory.
+Check for version 0.5.5 and its SD ZIP before relying on an automatic update.
+In pupdate, include the core in Update All and check for a version pin.
+In Pocket Sync, check the selected version and include both the disk and
+the sample bank. A catalog entry alone does not confirm installation.
+The manual SD ZIP uses the same folders. Read READ-FIRST.txt for setup.

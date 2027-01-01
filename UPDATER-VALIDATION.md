@@ -1,3 +1,20 @@
+# 0.5.5 updater checks
+
+The registered SD ZIP filter matches this release. Both pupdate and Pocket Sync
+read the openFPGA Library v3 catalog. See [UPDATERS.md](UPDATERS.md).
+
+pupdate 5.9.0 installed this ZIP in three isolated folders using a local
+catalog containing only this core. We tested a fresh install, a targeted
+update from 0.5.4 and Update All from 0.5.4. All eleven core and asset files
+matched the ZIP. Existing test files for settings, game data and saves
+survived, including the V029 disk in the upgrade case. No hardware, public
+0.5.5 catalog installation or Pocket Sync application test was involved.
+
+openfpga-validator 0.7.0 returned 0 in standard mode. As with 0.5.4,
+its only recommendation was an optional c64 platform image.
+
+The following historical test concerns an earlier ID.
+
 # Updater validation - 27 October 2026
 
 ## Release package

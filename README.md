@@ -5,7 +5,7 @@ AI-assisted development. Not an official MiSTer or Analogue release.
 
 ## Download and install
 
-Download **C64-Pocket-0.5.4-Test-SD-EN.zip** from [Releases](../../releases/latest).
+Download **C64-Pocket-0.5.5-Test-SD-EN.zip** from [Releases](../../releases/latest).
 Back up your SD, power off Pocket, extract to its root and merge folders.
 **From 0.5.2: no renaming/migration.** From 0.5.1 or older, read
 [migration instructions](MIGRATION-EN.txt). Core ID `toby01019.C64`, platform `c64`.
@@ -19,19 +19,20 @@ TobyPink digital samples, reset, virtual keyboard with shifted labels,
 transparency and LOAD*/RUN, Dock USB keyboard, guarded disk autostart and
 an activity icon. Helpers can be switched off under Disk assist.
 
-**0.5.4 adds Magic Desk cartridges up to 512 KiB and Toby Pink V029.**
-Real-Pocket tests confirmed the tested Van Helsing and Impossible Mission 3
-trainer cartridges, Sherwood, and Toby Pink V029 including digital samples.
-The bitstream is identical to the hardware-tested 0.5.4-test1. Stable release:
-these tests do not cover every game or feature. Earlier reports cover
-D64/G64 autostart, disk swaps, EasyFlash and Dock USB keyboard operation.
-FPGA build, timing and simulations passed; see [validation](VALIDATION.txt).
+**0.5.5 includes Toby Try to Save the Pink V036.** Open Disk 8 at READY
+and choose `Games/Disketten D64/TobyPink-Pocket-V036.d64`. Wait about two
+minutes after the loading message, then press A. For digital effects enable
+512 KiB REU and Ultimate Audio (2 voices). Keep `V027-AUDIO.REU` as supplied.
+
+The FPGA bitstream and settings are unchanged from 0.5.4. Real Pocket tests
+covered V029 with digital effects, disk autostart, disk changes, EasyFlash,
+Magic Desk and the Dock keyboard. V036 passed [emulator and simulation
+checks](VALIDATION.txt). Its real Pocket test is pending.
 
 ## Updaters
 
-The core is registered with openFPGA Library. 0.5.4 requires the next catalog
-update before pupdate/Pocket Sync offer it. Manual installation works now.
-See [updater status](UPDATERS.md). Older releases remain as a rollback archive.
+Use the SD ZIP if 0.5.5 is missing from your updater. Availability depends
+on the openFPGA Library refresh. See [updater details](UPDATERS.md).
 
 ## Limits
 
